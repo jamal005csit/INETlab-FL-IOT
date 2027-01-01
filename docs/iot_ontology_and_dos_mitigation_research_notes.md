@@ -1,8 +1,6 @@
 # IoT Ontology and DoS Mitigation for a Planner-Executor-Verifier Agent
 
 > **Short Answer:** An ontology isn't required to detect or classify attacks, but it can help the agent choose and check a response. The agent can mitigate many DoS attacks if it controls a gateway or SDN controller. Federated learning (FL) alone blocks nothing.
->
-> **Scope Verdict:** Your saved scope is FL, IoT security, and AI attack detection and classification. It didn't mention an ontology, so my verdict on that is a recommendation.
 
 ---
 
@@ -21,7 +19,7 @@
 | **IoT ontology gap review** | Covers using security concepts with the W3C SSN sensor ontology, among other ontologies | Existing ones did not consider IoT devices' limited computing power |
 | **IIoT ontology systematic review** | No standardized ontology covers goal-oriented security modelling at both design and run time | Focused on industrial IoT |
 
-### Is It Used in Your Problem?
+### Is It Used in This Project?
 
 | Component | Need an ontology? |
 | :--- | :--- |
